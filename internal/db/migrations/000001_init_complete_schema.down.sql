@@ -1,0 +1,11 @@
+DROP TABLE IF EXISTS shared_packages;
+DROP TABLE IF EXISTS items_history;
+DROP TABLE IF EXISTS vault_items;
+DROP TABLE IF EXISTS devices;
+DROP TABLE IF EXISTS users;
+DROP TYPE IF EXISTS item_type;
+DROP TYPE IF EXISTS share_status;
+DROP TYPE IF EXISTS user_status;
+DROP TYPE IF EXISTS categories;
+DROP TYPE IF EXISTS breaches;
+DROP EXTENSION IF EXISTS "uuid-ossp";
