@@ -1,6 +1,6 @@
 module github.com/juarseve/pwned-manager-backend
 
-go 1.25.3
+go 1.25.0
 
 require golang.org/x/time v0.14.0
 
